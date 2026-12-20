@@ -1,0 +1,5 @@
+agent=0 ok=0 private=0 shared=0 left=2500 pool=1000 last=0
+agent=0 ok=1 private=2500 shared=700 left=0 pool=300 last=1
+agent=0 ok=0 private=0 shared=0 left=0 pool=300 last=1
+agent=1 ok=0 private=0 shared=0 left=100 pool=300 last=0
+agent=1 ok=1 private=100 shared=300 left=0 pool=0 last=1

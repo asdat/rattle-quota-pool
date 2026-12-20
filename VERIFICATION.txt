@@ -1,0 +1,21 @@
+15625 reference cases passed
+source_contracts UNSAT
+missing_return_or_overflow UNSAT
+admission UNSAT
+priority UNSAT
+ceiling UNSAT
+conservation UNSAT
+freshness UNSAT
+rejection UNSAT
+history_base UNSAT
+history_step UNSAT
+source_equals_mir UNSAT
+Demo replay passed
+Detected admission id <= last => id < last
+Detected admission || cost == 0 => [removed]
+Detected ceiling && cost - personal <= ceiling => [removed]
+Detected missing_return_or_overflow cost - personal <= shared && => [removed]
+Detected history_step personal - cost, => personal,
+Detected priority id, personal, => id, cost,
+Detected freshness shared, id, => shared, last,
+Detected rejection shared, last, 0 => shared, id, 0
